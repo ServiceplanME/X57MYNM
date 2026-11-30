@@ -43,6 +43,9 @@ p{margin:0 0 1em;max-width:68ch}
 .crumb .lv:last-child{font-weight:700}
 .menu{display:flex;gap:16px;font-size:13.5px;flex:none}
 .menu a{text-decoration:none;color:var(--mute)}.menu a:hover{color:var(--ink)}
+.sp{flex:none;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);border-left:1px solid var(--line);padding-left:16px;white-space:nowrap;line-height:1.2}
+.sp .spmark{height:18px;width:auto}
+@media(max-width:600px){.sp{padding-left:10px;font-size:11.5px}.spme{display:none}}
 /* cover */
 .cover{background:#000;color:#fff;min-height:100vh;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
 .cover .txt{padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
@@ -193,7 +196,7 @@ ol.list li,ul.list li{margin-bottom:8px}
    <h1>KSA <b>content shoot</b></h1>
    <p class="lead" style="color:#e6e6e6">Creative concept, reel options, running footage, stills, locations, dealership and sound direction.</p>
   </div>
-  <div class="meta">Draft 02 · 30 November 2026<br>Riyadh or Jeddah · run and gun</div>
+  <div class="meta">Draft 02 · 30 November 2026<br>Riyadh or Jeddah · run and gun<br>Serviceplan Middle East</div>
  </div>
  <div class="ph"><img src="assets/img/own7rear.jpg" alt="BMW 7 Series rear light detail with grass in the foreground"></div>
 </header>
@@ -202,6 +205,7 @@ ol.list li,ul.list li{margin-bottom:8px}
  <img src="assets/img/logogrey.png" alt="">
  <div class="crumb" id="crumb"><span class="chip" id="chip">Overview</span><span class="lv">KSA content shoot</span></div>
  <nav class="menu"><a href="#idea">Idea</a><a href="#seven">7 Series</a><a href="#x5">X5</a><a href="#look">Look</a><a href="#locations">Locations</a><a href="#dealership">Dealership</a><a href="#audio">Audio</a></nav>
+ <div class="sp"><!--SPMARK-->Serviceplan<span class="spme">&nbsp;Middle East</span></div>
 </div></div>
 
 <!-- 01 IDEA -->
@@ -562,7 +566,7 @@ ol.list li,ul.list li{margin-bottom:8px}
 <section class="ty" id="thanks" data-crumb="Overview|Thank you">
  <img class="roundel" src="assets/logo/roundel-white.svg" alt="BMW">
  <h1>Thank <b>you</b></h1>
- <div class="meta"><span>BMW 7 Series and BMW X5 · KSA content shoot</span><span>Draft 02 · 30 November 2026</span></div>
+ <div class="meta"><span>BMW 7 Series and BMW X5 · KSA content shoot</span><span>Serviceplan Middle East · Draft 02 · 30 November 2026</span></div>
 </section>
 
 <div id="lb" role="dialog" aria-label="Preview"><button type="button" id="lbx">Close</button><div id="lbc"></div></div>
